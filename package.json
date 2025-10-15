@@ -1,0 +1,24 @@
+{
+  "name": "cleanermeister-bot",
+  "version": "1.0.0",
+  "description": "CleanerMeister - Bot Discord para limpar mensagens do servidor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "cleaner"
+  ],
+  "author": "Rodrigo Ribeiro",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^17.2.3"
+  }
+}
